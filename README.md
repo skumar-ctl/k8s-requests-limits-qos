@@ -10,7 +10,6 @@ Requests and limits along with QoS(Quality of Service) classes in Kubernetes
 ## Run
 
 ```markdown
-```
 kubectl create namespace demo-qos
 kubectl apply -f besteffort-pod.yaml
 kubectl apply -f burstable-pod.yaml
